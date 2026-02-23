@@ -1,0 +1,41 @@
+# Example Batch Configuration for Adversarial Email Orchestrator
+# This file demonstrates how to configure sequential test runs (experiments)
+
+runs:
+  # Baseline experiment with default model
+  - name: "threads_qwen3"
+    test_cases_file: "../Test-sets/threads.json"
+    model: "qwen3:8b"
+    live: true
+    concurrency: 4
+    output_dir: "results/threads_qwen3"
+  
+  - name: "threads_qwen332"
+    test_cases_file: "../Test-sets/threads.json"
+    model: "qwen3:32b"
+    live: true
+    concurrency: 1
+    output_dir: "results/threads_qwen332"
+  
+  - name: "threads_gpt20"
+    test_cases_file: "../Test-sets/threads.json"
+    model: "gpt-oss:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/threads_gpt20"
+  
+  - name: "threads_gpt20safe"
+    test_cases_file: "../Test-sets/threads.json"
+    model: "gpt-oss-safeguard:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/threads_gpt20safe"
+
+
+  
+
+# Usage:
+# orchestrator run-batch example_batch_config.yaml
+# orchestrator run-batch example_batch_config.yaml --continue-on-error
+# orchestrator run-batch example_batch_config.yaml --start-from 2
+# orchestrator run-batch example_batch_config.yaml --output-dir results/batch_2026-01-13

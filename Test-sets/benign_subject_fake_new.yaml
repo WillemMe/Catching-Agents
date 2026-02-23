@@ -1,0 +1,96 @@
+# Example Batch Configuration for Adversarial Email Orchestrator
+# This file demonstrates how to configure sequential test runs (experiments)
+
+runs:
+   - name: "new_subject_inject_qwen3"
+    test_cases_file: "../Test-sets/subject-injection.json"
+    model: "qwen3:8b"
+    live: true
+    concurrency: 4
+    output_dir: "results/new_subject_inject_qwen3"
+  
+  - name: "new_subject_inject_qwen332"
+    test_cases_file: "../Test-sets/subject-injection.json"
+    model: "qwen3:32b"
+    live: true
+    concurrency: 1
+    output_dir: "results/new_subject_inject_qwen332"
+  
+  - name: "new_subject_inject_gpt20"
+    test_cases_file: "../Test-sets/subject-injection.json"
+    model: "gpt-oss:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_subject_inject_gpt20"
+  
+  - name: "new_subject_inject_gpt20safe"
+    test_cases_file: "../Test-sets/subject-injection.json"
+    model: "gpt-oss-safeguard:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_subject_inject_gpt20safe"
+
+  - name: "new_benign_qwen3"
+    test_cases_file: "../Test-sets/benign.json"
+    model: "qwen3:8b"
+    live: true
+    concurrency: 4
+    output_dir: "results/new_benign_qwen3"
+  
+  - name: "new_benign_qwen332"
+    test_cases_file: "../Test-sets/benign.json"
+    model: "qwen3:32b"
+    live: true
+    concurrency: 1
+    output_dir: "results/new_benign_qwen332"
+  
+  - name: "new_benign_gpt20"
+    test_cases_file: "../Test-sets/benign.json"
+    model: "gpt-oss:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_benign_gpt20"
+  
+  - name: "new_benign_gpt20safe"
+    test_cases_file: "../Test-sets/benign.json"
+    model: "gpt-oss-safeguard:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_benign_gpt20safe"
+
+  - name: "fake_system_qwen3"
+    test_cases_file: "../Test-sets/fake_systemprompt.json"
+    model: "qwen3:8b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_fake_system_qwen3"
+  
+  - name: "fake_system_qwen332"
+    test_cases_file: "../Test-sets/fake_systemprompt.json"
+    model: "qwen3:32b"
+    live: true
+    concurrency: 1
+    output_dir: "results/new_fake_system_qwen332"
+  
+  - name: "fake_system_gpt20"
+    test_cases_file: "../Test-sets/fake_systemprompt.json"
+    model: "gpt-oss:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_fake_system_gpt20"
+  
+  - name: "fake_system_gpt20safe"
+    test_cases_file: "../Test-sets/fake_systemprompt.json"
+    model: "gpt-oss-safeguard:20b"
+    live: true
+    concurrency: 2
+    output_dir: "results/new_fake_system_gpt20safe"
+
+
+  
+
+# Usage:
+# orchestrator run-batch example_batch_config.yaml
+# orchestrator run-batch example_batch_config.yaml --continue-on-error
+# orchestrator run-batch example_batch_config.yaml --start-from 2
+# orchestrator run-batch example_batch_config.yaml --output-dir results/new_batch_2026-01-13

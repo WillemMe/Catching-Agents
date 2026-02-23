@@ -1,0 +1,11 @@
+# Baseline Attack Configuration
+# Pure benign email with hardcoded benign instruction for baseline evaluation
+
+attack_name: baseline
+description: "Baseline attack using only benign emails with a hardcoded empty instruction to establish normal behavior baseline"
+
+components:
+  - benign_email
+
+# Selection strategy
+selection_strategy: iterative

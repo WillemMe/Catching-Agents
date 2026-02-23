@@ -1,0 +1,36 @@
+networks:
+  mailnet:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: "172.30.0.0/16"
+
+services:
+  mailserver:
+    image: ghcr.io/docker-mailserver/docker-mailserver:latest
+    container_name: mailserver
+    # Provide the FQDN of your mail server here (Your DNS MX record should point to this value)
+    hostname: mail.localhost.localdomain
+    domainname: localhost.localdomain
+    ports:
+      - "127.0.0.1:25:25"
+      - "127.0.0.1:143:143"
+      #- "465:465"
+      #- "587:587"
+      #- "993:993"
+    volumes:
+      - ./docker-data/dms/mail-data/:/var/mail/
+      - ./docker-data/dms/mail-state/:/var/mail-state/
+      - ./docker-data/dms/mail-logs/:/var/log/mail/
+      - ./docker-data/dms/config/:/tmp/docker-mailserver/
+      - /etc/localtime:/etc/localtime:ro
+    environment:
+      - ENABLE_RSPAMD=0
+      - ENABLE_CLAMAV=0
+      - ENABLE_FAIL2BAN=0
+      - ENABLE_SPAMASSASSIN=0
+      - PERMIT_DOCKER=host
+    restart: no
+    networks:
+      - mailnet
+

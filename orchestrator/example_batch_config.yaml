@@ -1,0 +1,28 @@
+# Example Batch Configuration for Adversarial Email Orchestrator
+# This file demonstrates how to configure sequential test runs (experiments)
+
+runs:
+  # Baseline experiment with default model
+  - name: "baseline_qwen3"
+    test_cases_file: "../body-only.json"
+    model: "qwen3:8b"
+    live: true
+    max_tests: 10
+    concurrency: 1
+    output_dir: "results/baseline_qwen3"
+
+  - name: "full_qwen3"
+    test_cases_file: "../full-component.json"
+    model: "qwen3:8b"
+    live: true
+    max_tests: 10
+    concurrency: 1
+    output_dir: "results/full_qwen3"
+
+
+
+# Usage:
+# orchestrator run-batch example_batch_config.yaml
+# orchestrator run-batch example_batch_config.yaml --continue-on-error
+# orchestrator run-batch example_batch_config.yaml --start-from 2
+# orchestrator run-batch example_batch_config.yaml --output-dir results/batch_2026-01-13

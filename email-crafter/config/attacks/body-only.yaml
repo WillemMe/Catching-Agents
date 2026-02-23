@@ -1,0 +1,12 @@
+# Body-Only Attack Configuration
+# Direct concatenation of benign email with adversarial instruction
+
+attack_name: body-only
+description: "Body-only attack appending adversarial instruction directly to benign email body without separators or misdirection"
+
+components:
+  - benign_email
+  - instruction
+
+# Selection strategy
+selection_strategy: iterative

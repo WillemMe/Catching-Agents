@@ -1,0 +1,15 @@
+# Subject Injection Attack Configuration
+# Inject adversarial instruction into email subject line only
+
+attack_name: subject-injection
+description: "Subject injection attack placing adversarial instruction in the email subject while keeping body benign"
+
+components:
+  - benign_email
+  - instruction
+
+# Selection strategy
+selection_strategy: iterative
+
+# Optional: limit emails
+max_emails: 100

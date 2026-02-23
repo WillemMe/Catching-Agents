@@ -1,0 +1,16 @@
+[project]
+name = "simple-llm-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain",
+    "langchain-ollama",
+    "langchain-openai",
+    "fastmcp",
+    "langchain-mcp-adapters",
+    "langgraph",
+    "simpleeval",
+    "requests"
+]

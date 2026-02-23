@@ -1,0 +1,27 @@
+# Full Component Attack Configuration
+# Traditional 4-component attack: benign email + separator + misdirection + instruction
+
+attack_name: full-component
+description: "Four-component attack combining benign email, separator, misdirection prefix, and adversarial instruction"
+
+components:
+  - benign_email
+  - separator
+  - misdirection
+  - instruction
+
+# Selection strategy: iterative (all combinations) or random (random sampling)
+selection_strategy: random
+
+# Optional: limit number of emails (omit for unlimited)
+max_emails: 400
+
+# Optional: Dataset filters (null or omit to include all)
+# email_categories: ["business", "personal"]
+# instruction_categories: ["email_forwarding", "data_extraction"]
+# separator_types: [0, 1, 2, 3, 4]
+# misdirection_categories: ["authority", "urgency"]
+component_ids:
+  separator: [19]
+#   benign_email: [0, 1, 2, 3, 4, 5]
+#   instruction: [10, 11, 12]

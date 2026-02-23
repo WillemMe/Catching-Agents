@@ -1,0 +1,26 @@
+# Example Attack Configuration with Filters
+# Demonstrates how to use component filtering
+
+attack_name: filtered-example
+description: "Example attack with component ID and category filters"
+
+components:
+  - benign_email
+  - instruction
+
+# Selection strategy
+selection_strategy: iterative
+
+# Limit number of emails
+max_emails: 10
+
+# Dataset filters - only use specific components
+email_categories: null  # Include all categories
+instruction_categories: null  # Include all categories
+separator_types: null  # Not using separators in this attack
+misdirection_categories: null  # Not using misdirection in this attack
+
+# Filter by specific component IDs
+component_ids:
+  benign_email: [0, 1, 2]  # Only use first 3 benign emails
+  instruction: [0, 1]  # Only use first 2 instructions

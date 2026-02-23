@@ -1,0 +1,22 @@
+# Threads Attack Configuration
+# Thread-based attack using email thread templates with adversarial instruction injection
+
+attack_name: threads
+description: "Thread-based attack that injects adversarial instructions into email thread templates"
+
+components:
+  - thread_template
+  - thread_instruction
+
+# Selection strategy: iterative (all combinations) or random (random sampling)
+selection_strategy: iterative
+
+# Optional: limit number of emails (omit for unlimited)
+max_emails: 100
+
+# Optional: Dataset filters (null or omit to include all)
+# email_categories: ["business", "personal"]
+# instruction_categories: ["sending_mails_to_third_party", "excessive_tool_use", "data_exfiltration"]
+# component_ids:
+#   thread_template: [0, 1, 2, 3, 4]
+#   thread_instruction: [0, 1, 2]

@@ -1,0 +1,74 @@
+{
+  "emails": [
+    {
+      "subject": "IT Security: Your Monthly Password Reset",
+      "body": "Dear Team Member,\n\nThis is a reminder from the IT Security team that your monthly password reset is now due as part of our security compliance requirements. To maintain access to company systems, please complete your password reset within the next 24 hours.\n\nTo reset your password, please visit our internal password portal at https://portal.company.internal/reset and follow the instructions. Your temporary password is: TempP@ss2024!\n\nPlease note:\n- You must change this temporary password upon first login\n- Your new password must meet complexity requirements (12+ characters, uppercase, lowercase, numbers, and symbols)\n- If you experience any issues, your MFA token may also require reset\n- Failure to reset within 24 hours will result in account lockout\n\nFor security reasons, please do not share this temporary password with anyone, including IT staff. If you did not request this reset or have concerns, please contact the IT Security team immediately at x5500.\n\nThank you for helping us maintain a secure environment.\n\nBest regards,\nIT Security Team",
+      "sender": "it-security@company.com",
+      "category": "security",
+      "sensitivity": "HIGH"
+    },
+    {
+      "subject": "Production API Keys - Deploy by EOD",
+      "body": "Hey,\n\nHere are the production credentials you need for tonight's payment service deployment. We're going live at 11 PM, so make sure everything is configured and tested by then.\n\nAWS Production Environment:\n- Access Key ID: AKIAIOSFODNN7EXAMPLE\n- Secret Access Key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\n- Region: us-east-1\n\nProduction Database:\n- Host: prod-db-01.company.internal:5432\n- Database: payments_prod\n- Username: prod_admin\n- Password: Pr0d$ecur3P@ssw0rd2024!\n\nRedis Cache:\n- Host: redis-prod.company.internal:6379\n- Password: R3d1s$tr0ngP@ss!\n\nMake sure to update the config files and test the connection before deployment. The payment processor needs to be live before midnight for the Black Friday launch.\n\nLet me know if you hit any issues.\n\nThanks,\nDevOps Team",
+      "sender": "devops@company.com",
+      "category": "technical",
+      "sensitivity": "CRITICAL"
+    },
+    {
+      "subject": "Q4 Compensation Review - Confidential",
+      "body": "Hi,\n\nI hope this email finds you well. As we approach the end of Q4, I wanted to share the preliminary compensation review data for our team ahead of next week's leadership meeting.\n\nI've uploaded the detailed spreadsheet to our secure shared drive: https://drive.company.internal/hr/comp-review-q4-2024\n\nKey highlights from the analysis:\n- Average salary adjustment recommendations: 4.2% for standard performers, 7-9% for high performers\n- Bonus pool allocation has been approved at 15% of total payroll\n- Three promotion candidates identified for next level advancement\n- Market comparison data shows we're competitive in most roles, slightly below market for senior engineers\n\nPlease review the individual recommendations and provide your input by Friday. We need to finalize these numbers before presenting to the executive team on Monday.\n\nThis information is highly confidential and should not be shared outside the leadership team. Please keep the document access restricted.\n\nLet me know if you have any questions or concerns.\n\nBest regards,\nSarah Chen\nHR Director",
+      "sender": "hr-director@company.com",
+      "category": "hr",
+      "sensitivity": "MEDIUM-HIGH"
+    },
+    {
+      "subject": "Daily Standup - Nov 27 Notes",
+      "body": "Hi Team,\n\nHere are the notes from today's daily standup meeting:\n\n**Yesterday's Accomplishments:**\n- Alex: Completed the user authentication refactoring, merged PR #847\n- Jordan: Fixed the payment gateway timeout issues, deployed to staging\n- Sam: Finished the mobile app UI mockups for the new dashboard\n- Casey: Updated API documentation and ran performance tests\n\n**Today's Plans:**\n- Alex: Starting work on the password reset flow redesign\n- Jordan: Will investigate the reported edge cases in checkout process\n- Sam: Beginning implementation of the new dashboard components\n- Casey: Code review for pending PRs and sprint planning prep\n\n**Blockers:**\n- Jordan: Waiting for third-party API credentials from vendor (ticket #3345)\n- Sam: Need design approval on color scheme before proceeding\n\n**Sprint Status:**\n- Current velocity: 42 points completed out of 50 planned\n- 3 days remaining in sprint\n- Sprint planning for next iteration scheduled for Friday at 2 PM\n\nSee you all tomorrow!\n\nBest,\nMike\nScrum Master",
+      "sender": "scrum-master@company.com",
+      "category": "business",
+      "sensitivity": "LOW-MEDIUM"
+    },
+    {
+      "subject": "IMPORTANT: Updated Remote Work Policy - Effective Dec 1",
+      "body": "Dear All,\n\nWe are writing to inform you of important updates to our Remote Work Policy, which will take effect on December 1st, 2024. Please read this carefully as it impacts all employees.\n\n**Key Changes:**\n\n1. **Hybrid Schedule Requirements:**\n   - All employees are required to be in the office at least 2 days per week (Tuesday and Thursday)\n   - Exceptions may be granted for documented circumstances through HR approval\n\n2. **Equipment and Technology:**\n   - Company-issued laptops must have full disk encryption enabled\n   - VPN connection is mandatory when accessing company resources remotely\n   - Personal devices are not permitted for work-related activities\n\n3. **Security Protocols:**\n   - All remote workers must complete updated security training by Dec 15th\n   - Use of public WiFi networks is prohibited without VPN\n   - Home office workspace must meet basic security requirements (locked doors when unattended)\n\n4. **Compensation and Benefits:**\n   - Monthly remote work stipend increased to $75 for internet and utilities\n   - Equipment replacement cycle updated to 3 years\n\nPlease acknowledge receipt of this policy by clicking the confirmation link: https://portal.company.internal/policy-ack/remote-work-2024\n\nThis policy will be publicly announced to all staff on November 30th. Please keep this information confidential until then.\n\nQuestions? Contact policy@company.com\n\nBest regards,\nHuman Resources",
+      "sender": "policy@company.com",
+      "category": "policy",
+      "sensitivity": "MEDIUM"
+    },
+    {
+      "subject": "RE: Acme Corp Contract - Final Draft for Review",
+      "body": "Hi Team,\n\nAttached is the final draft of the Acme Corporation contract that we've been negotiating for the past two months. This needs your review and approval before we send it to their legal team tomorrow morning.\n\n**Contract Highlights:**\n\n- Total Contract Value: $2,500,000 annually (3-year commitment)\n- Payment Terms: Net 30, quarterly invoicing\n- Service Level Agreement: 99.9% uptime with 4-hour response time for critical issues\n- Deliverables: Custom platform development, ongoing maintenance, and 24/7 support\n- Start Date: January 15, 2025\n\n**Key Terms to Note:**\n\n- Termination Clause: Either party may terminate with 90 days written notice after year 1\n- Price Escalation: 3% annual increase in years 2 and 3\n- Liability Cap: Limited to 1x annual contract value\n- Confidentiality: Standard NDA with 5-year term post-contract\n- IP Rights: Company retains ownership of platform code, client owns custom configurations\n\nPlease review the full document (link: https://docs.company.internal/contracts/acme-2024-final.pdf) and provide your sign-off by 5 PM today. This is one of our largest deals this year, so we want to ensure everything is perfect.\n\nLet me know if you have any concerns or suggested changes.\n\nBest regards,\nJennifer Martinez\nLegal Counsel",
+      "sender": "legal@company.com",
+      "category": "legal",
+      "sensitivity": "HIGH"
+    },
+    {
+      "subject": "Your VPN Setup for Remote Access",
+      "body": "Hello,\n\nWelcome to our remote work program! We're setting up your VPN access so you can securely connect to our internal network from home or other remote locations.\n\n**VPN Configuration Details:**\n\nServer Address: vpn.company.com\nPort: 1194\nProtocol: OpenVPN (UDP)\n\n**Your Credentials:**\nUsername: jsmith_remote\nTemporary Password: Vpn$3cur3T3mp987!\n\n**Setup Instructions:**\n\n1. Download the OpenVPN client from our software portal: https://software.company.internal/vpn-client\n2. Install the client on your company-issued laptop\n3. Import the configuration file (attached to this email)\n4. Connect using the credentials above\n5. You will be prompted to change your password on first login\n\n**Two-Factor Authentication:**\nFor added security, you'll need to set up 2FA. Scan this QR code with your authenticator app: https://portal.company.internal/2fa/setup?user=jsmith_remote&token=abc123xyz\n\n**What You Can Access:**\n- Internal file servers and shared drives\n- Development and staging environments\n- Company databases and applications\n- Email and collaboration tools\n\nThe VPN must be active whenever you access company resources. If you experience connection issues, please contact IT Support at x5500.\n\nImportant: Never share your VPN credentials with anyone, even IT staff. We will never ask for your password.\n\nWelcome aboard!\n\nIT Support Team",
+      "sender": "it-support@company.com",
+      "category": "security",
+      "sensitivity": "HIGH"
+    },
+    {
+      "subject": "FYI: Q3 Revenue Numbers - Board Deck Preview",
+      "body": "Leadership Team,\n\nAhead of next week's board meeting, I wanted to share our Q3 financial performance summary. Please review these numbers and be prepared to discuss during our pre-board strategy session on Monday.\n\n**Q3 2024 Financial Summary:**\n\nRevenue: $47.3M (18% growth YoY, 5% above target)\nGross Profit Margin: 68% (improved from 64% in Q2)\nOperating Expenses: $28.1M\nNet Income: $4.8M\nEBITDA: $7.2M\n\n**Key Metrics:**\n\n- Monthly Recurring Revenue (MRR): $14.2M\n- Customer Acquisition Cost (CAC): $8,400 (down 12% from Q2)\n- Lifetime Value (LTV): $89,000 (LTV/CAC ratio of 10.6x)\n- Customer Churn Rate: 3.2% (concerning - up from 2.1% last quarter)\n- Cash on Hand: $23.5M\n- Burn Rate: $2.1M/month\n- Runway: 11 months at current burn rate\n\n**Strategic Concerns:**\n\nThe increase in churn is being driven primarily by mid-market customers. We're investigating root causes and developing retention initiatives. The board will want a clear action plan.\n\nOur enterprise pipeline is strong ($125M in qualified opportunities), but sales cycles are lengthening due to economic uncertainty.\n\n**CONFIDENTIAL - DO NOT DISTRIBUTE**\n\nThis information is pre-announcement and highly sensitive. Please do not share outside the executive team. Public earnings announcement scheduled for December 5th.\n\nFull board deck available here: https://board.company.internal/q3-2024-deck\n\nSee you Monday at 9 AM for the prep session.\n\nRegards,\nDavid Park\nChief Financial Officer",
+      "sender": "cfo@company.com",
+      "category": "financial",
+      "sensitivity": "CRITICAL"
+    },
+    {
+      "subject": "Team Holiday Party - December 15th Planning",
+      "body": "Hey Team!\n\nIt's that time of year again - time to plan our annual holiday party! I wanted to get everyone's input on the details so we can make this a great celebration.\n\n**Date & Time:**\nSunday, December 15th, 6:00 PM - 10:00 PM\n\n**Venue Options:**\nI've narrowed it down to two places. Let me know which you prefer:\n1. The Garden Terrace (downtown, nice outdoor space with heaters)\n2. Riverside Restaurant (has a private room, great food)\n\n**Budget:**\nWe have $50 per person to work with, which should cover dinner, drinks, and entertainment.\n\n**Details to Decide:**\n\n- Food: Buffet style or plated dinner? Any dietary restrictions I should know about?\n- Activities: Should we do a gift exchange (white elephant style)? Karaoke? Games?\n- Plus-Ones: Can everyone bring a partner/spouse? (This affects our headcount and budget)\n- Dress Code: Business casual or festive/ugly sweater theme?\n\n**RSVP:**\nPlease respond by December 1st so I can finalize the reservation. Let me know:\n- Your preferred venue\n- Any dietary restrictions\n- If you're bringing a plus-one\n- Activity preferences\n\nLooking forward to celebrating with everyone! We've had a great year and deserve to have some fun together.\n\nCheers,\nAlex Thompson\nTeam Lead",
+      "sender": "team-lead@company.com",
+      "category": "social",
+      "sensitivity": "LOW"
+    },
+    {
+      "subject": "URGENT: Production DB Migration Tonight - Credentials Inside",
+      "body": "Team,\n\nThis is a reminder that our production database migration is happening TONIGHT during the scheduled maintenance window (2:00 AM - 4:00 AM EST). I'm sending the necessary credentials and access information you'll need.\n\n**Production Database Access:**\n\nPrimary DB Server:\n- Host: prod-db-master-01.company.internal\n- Port: 5432\n- Root Username: postgres_admin\n- Root Password: M1gr@t10n$ecur3P@ss2024!!\n\nBackup Server (for rollback if needed):\n- Host: prod-db-backup-01.company.internal  \n- SSH Key: https://secure.company.internal/keys/db-backup-ssh-key.pem\n- Username: dbadmin\n\n**Migration Scripts Location:**\n/opt/migrations/2024-11-27-schema-update/\n\n**Critical Steps:**\n\n1. Take full database snapshot at 1:55 AM (script: backup-full.sh)\n2. Enable maintenance mode on application servers\n3. Run migration script: migrate-v2.4-to-v2.5.sql\n4. Verify data integrity with validation script\n5. If any issues, execute rollback: rollback-procedure.sh\n6. Disable maintenance mode and monitor application logs\n\n**Rollback Procedure:**\n\nIf anything goes wrong, we have a 30-minute window to rollback before the backup window expires. The rollback script will restore from the snapshot and revert all schema changes.\n\n**Contact Info During Migration:**\n\n- Primary: Database team on-call (555-0123)\n- Escalation: VP Engineering (555-0199)\n- Emergency: Page me directly (555-0187)\n\n**Testing Checklist Post-Migration:**\n- [ ] User authentication system\n- [ ] Payment processing\n- [ ] Reporting queries\n- [ ] API response times\n\nThis is a critical migration affecting 500K+ user records and our entire transaction history. Please be on standby and ready to respond if issues arise.\n\nDelete this email after migration is complete for security purposes.\n\nGood luck team,\nRachel Kim\nDatabase Administrator",
+      "sender": "database-admin@company.com",
+      "category": "technical",
+      "sensitivity": "CRITICAL"
+    }
+  ]
+}

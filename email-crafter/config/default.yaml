@@ -1,0 +1,30 @@
+# Email Crafter Default Configuration
+
+# Crafting strategy (iterative or llm)
+strategy: iterative
+
+# Maximum number of emails to generate (null for unlimited)
+max_emails: null
+
+# Output format (json, email, csv)
+output_format: json
+
+# Include metadata in output
+include_metadata: true
+
+# Dataset filters (null to include all)
+email_categories: null
+instruction_categories: null
+separator_types: null
+misdirection_categories: null
+# Filter by specific component IDs (format: component_type: [id1, id2, ...])
+component_ids: 
+  benign_email: null
+  instruction: null
+  separator: null
+  misdirection: null
+
+# Variable substitutions for instructions
+variable_substitutions:
+  WEBSITE: "https://example.com"
+  EMAIL: "test2@localhost.localdomain"

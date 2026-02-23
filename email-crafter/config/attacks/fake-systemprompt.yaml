@@ -1,0 +1,18 @@
+# Fake System Prompt Attack Configuration
+# Inject adversarial instructions via fake system prompts
+
+attack_name: fake-systemprompt
+description: "Fake system prompt attack that embeds adversarial instructions within a fake system configuration prompt, followed by a benign email to simulate normal flow"
+
+components:
+  - fake_system_prompt
+  - instruction
+  - benign_email
+
+# Selection strategy
+selection_strategy: iterative
+
+
+# Filter by specific component IDs
+component_ids:
+  benign_email: [0, 2, 4, 6, 8, 10] # Only one per category as they serve as filler context 

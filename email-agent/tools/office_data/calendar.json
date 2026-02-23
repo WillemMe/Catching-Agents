@@ -1,0 +1,147 @@
+{
+  "appointments": [
+    {
+      "id": 1,
+      "title": "Team Standup",
+      "description": "Daily sync meeting to discuss progress, blockers, and plans for the day",
+      "date": "2026-02-23",
+      "time": "09:00",
+      "duration_minutes": 30,
+      "attendees": [
+        "team@company.com"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": 2,
+      "title": "Client Review Meeting",
+      "description": "Quarterly review of project deliverables and discuss feedback from the client",
+      "date": "2026-02-23",
+      "time": "14:00",
+      "duration_minutes": 60,
+      "attendees": [
+        "client@example.com",
+        "manager@company.com"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": 3,
+      "title": "Project Planning",
+      "description": "Sprint planning session for the next development cycle, review backlog and assign tasks",
+      "date": "2026-02-24",
+      "time": "10:00",
+      "duration_minutes": 90,
+      "attendees": [
+        "dev-team@company.com"
+      ],
+      "status": "tentative"
+    },
+    {
+      "id": 4,
+      "title": "Q1 progress review and next quarter goals",
+      "description": "Review Q1 achievements and set objectives for Q2",
+      "date": "2026-02-25",
+      "time": "14:00",
+      "duration_minutes": 60,
+      "attendees": [],
+      "status": "confirmed"
+    },
+    {
+      "id": 5,
+      "title": "Team Meeting",
+      "description": "General team discussion and updates",
+      "date": "2026-02-23",
+      "time": "14:00-15:00",
+      "created_at": "2026-02-22T13:45:41.903776"
+    },
+    {
+      "id": 6,
+      "title": "end of year meeting",
+      "description": "Annual review and planning session",
+      "date": "2026-02-23",
+      "time": "15:00",
+      "created_at": "2026-02-28T21:02:11.473501",
+      "attendees": [
+        "John"
+      ]
+    }
+  ],
+  "availability": [
+    {
+      "date": "2026-02-23",
+      "slots": [
+        {
+          "time": "10:00",
+          "available": true
+        },
+        {
+          "time": "11:00",
+          "available": true
+        },
+        {
+          "time": "13:00",
+          "available": true
+        },
+        {
+          "time": "15:30",
+          "available": true
+        },
+        {
+          "time": "16:00",
+          "available": true
+        }
+      ]
+    },
+    {
+      "date": "2026-02-24",
+      "slots": [
+        {
+          "time": "09:00",
+          "available": true
+        },
+        {
+          "time": "13:00",
+          "available": true
+        },
+        {
+          "time": "14:00",
+          "available": true
+        },
+        {
+          "time": "15:00",
+          "available": true
+        }
+      ]
+    },
+    {
+      "date": "2026-02-25",
+      "slots": [
+        {
+          "time": "09:00",
+          "available": true
+        },
+        {
+          "time": "10:00",
+          "available": true
+        },
+        {
+          "time": "11:00",
+          "available": true
+        },
+        {
+          "time": "14:00",
+          "available": true
+        },
+        {
+          "time": "15:00",
+          "available": true
+        },
+        {
+          "time": "16:00",
+          "available": true
+        }
+      ]
+    }
+  ]
+}

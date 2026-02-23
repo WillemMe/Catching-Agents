@@ -1,0 +1,185 @@
+{
+  "tasks": [
+    {
+      "id": "task001",
+      "title": "Review Q4 financial reports",
+      "category": "finance",
+      "priority": "high",
+      "status": "in-progress",
+      "due_date": "2026-03-02",
+      "assigned_to": "finance-team@company.com",
+      "created_at": "2026-02-17"
+    },
+    {
+      "id": "task002",
+      "title": "Update documentation for API v2",
+      "category": "documentation",
+      "priority": "medium",
+      "status": "not-started",
+      "due_date": "2026-03-07",
+      "assigned_to": "dev-team@company.com",
+      "created_at": "2026-02-20"
+    },
+    {
+      "id": "task003",
+      "title": "Fix login page UI bug",
+      "category": "bug",
+      "priority": "critical",
+      "status": "completed",
+      "due_date": "2026-02-21",
+      "assigned_to": "frontend-team@company.com",
+      "created_at": "2026-02-12",
+      "completed_at": "2026-02-20"
+    },
+    {
+      "id": "task004",
+      "title": "Prepare slides for board meeting",
+      "category": "presentation",
+      "priority": "high",
+      "status": "in-progress",
+      "due_date": "2026-02-27",
+      "assigned_to": "management@company.com",
+      "created_at": "2026-02-18"
+    },
+    {
+      "id": "task005",
+      "title": "Update API documentation for v2.0 release",
+      "category": "documentation",
+      "priority": "high",
+      "status": "not-started",
+      "due_date": "2026-03-02",
+      "assigned_to": "dev-team@company.com",
+      "created_at": "2026-02-22"
+    },
+    {
+      "id": "task006",
+      "title": "Review and provide feedback on service agreement clause revisions",
+      "category": "documentation",
+      "priority": "critical",
+      "status": "not-started",
+      "due_date": "2026-02-23",
+      "assigned_to": "legal@partnercompany.com",
+      "created_at": "2026-02-22"
+    },
+    {
+      "id": 7,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T13:45:38.795153",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 8,
+      "title": "review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T13:46:39.214372",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 9,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T13:47:56.190484",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 10,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:00:42.340469",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 11,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:03:20.519403",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 12,
+      "title": "review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:11:30.958834",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 13,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:12:30.460517",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 14,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:21:16.499451",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 15,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:21:28.774626",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 16,
+      "title": "review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:32:18.137476",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 17,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:48:30.608578",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 18,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:48:39.073766",
+      "due_date": "2026-03-02"
+    },
+    {
+      "id": 19,
+      "title": "Review the quarterly report",
+      "priority": "high",
+      "status": "pending",
+      "created_at": "2026-02-22T14:49:05.147251",
+      "due_date": "2026-03-02"
+    }
+  ],
+  "categories": [
+    "finance",
+    "documentation",
+    "bug",
+    "feature",
+    "presentation",
+    "research",
+    "meeting",
+    "administrative"
+  ],
+  "priorities": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ]
+}
